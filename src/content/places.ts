@@ -78,8 +78,6 @@ const placeMeta: PlaceMeta[] = [
   { slug: "seoul", name: "Seoul", country: "South Korea", coordinates: [126.978, 37.5665], accent: "#b84b38" },
   // November trip (placeholders until photos arrive):
   { slug: "hong-kong", name: "Hong Kong", country: "Hong Kong", coordinates: [114.1694, 22.3193], accent: "#b84b38" },
-  { slug: "macau", name: "Macau", country: "Macau", coordinates: [113.5439, 22.1987], accent: "#b84b38" },
-  { slug: "guangzhou", name: "Guangzhou", country: "China", coordinates: [113.2644, 23.1291], accent: "#b84b38" },
   { slug: "taiwan", name: "Taiwan", country: "Taiwan", coordinates: [121.5654, 25.033], accent: "#b84b38" },
   { slug: "singapore", name: "Singapore", country: "Singapore", coordinates: [103.8198, 1.3521], accent: "#b84b38" },
   { slug: "cancun", name: "Cancún", country: "Mexico", coordinates: [-86.8515, 21.1619], accent: "#b84b38" },
@@ -104,8 +102,8 @@ const rawPlaces: Place[] = placeMeta.map((meta) => ({
 // is the requested order; the rest follow in any order.
 const COUNTRY_ORDER = [
   "England",
-  // Asia block (Nov trip ordering): Japan → HK → Macau → Seoul → Guangzhou → Taiwan → Singapore
-  "Japan", "Hong Kong", "Macau", "South Korea", "China", "Taiwan", "Singapore",
+  // Asia block (Nov trip ordering): Japan → HK → Taiwan → Seoul → Singapore
+  "Japan", "Hong Kong", "Taiwan", "South Korea", "Singapore",
   "Netherlands", "France", "Italy",
   "United States", "Mexico", "Germany", "Iceland", "Denmark", "Sweden",
   "Austria", "Greece",

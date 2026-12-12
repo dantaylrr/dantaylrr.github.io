@@ -23,8 +23,6 @@ const COUNTRY_EMOJI: Record<string, string> = {
   Japan: "🇯🇵 🗻 🍣",
   "South Korea": "🇰🇷 🏯 🍜",
   "Hong Kong": "🇭🇰 🌃 🥟",
-  Macau: "🇲🇴 🎰 🥮",
-  China: "🇨🇳 🏮 🥟",
   Taiwan: "🇹🇼 🏙️ 🧋",
   Singapore: "🇸🇬 🦁 🍜",
   Mexico: "🇲🇽 🏛️ 🌮",

@@ -5,6 +5,25 @@ import { useEffect, useState } from "react";
 import type { Photo } from "@/content/places";
 import styles from "./PhotoBoard.module.css";
 
+const COLUMN_LAYOUTS = [2, 3, 4] as const;
+// Gap between photos as a fraction of column width (approximate; only used to
+// decide which column is shortest).
+const GAP_RATIO = 0.08;
+
+/** Shortest-column masonry: deal photos in order into the currently shortest
+ *  column (leftmost wins ties), keeping each photo's original index for the lightbox. */
+function distribute(photos: Photo[], count: number) {
+  const columns = Array.from({ length: count }, () => [] as { photo: Photo; index: number }[]);
+  const heights = new Array<number>(count).fill(0);
+  photos.forEach((photo, index) => {
+    let target = 0;
+    for (let c = 1; c < count; c++) if (heights[c] < heights[target] - 1e-9) target = c;
+    columns[target].push({ photo, index });
+    heights[target] += photo.ratio + GAP_RATIO;
+  });
+  return columns;
+}
+
 export function PhotoBoard({ photos, placeName }: { photos: Photo[]; placeName: string }) {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
 
@@ -31,33 +50,43 @@ export function PhotoBoard({ photos, placeName }: { photos: Photo[]; placeName: 
   return (
     <>
       {/* A clean, minimalist gallery: tidy masonry columns, upright, evenly
-          spaced. Natural orientation (portrait/landscape) preserved; scales to
-          any number of photos. */}
+          spaced. Photos are dealt left-to-right into whichever column is
+          currently shortest, so they read across the page (01, 02, 03 ...)
+          and column bottoms end within one photo of each other. The 2/3/4
+          column layouts are all rendered (deterministic from the data, so no
+          hydration mismatch or post-load reflow) and CSS shows the one that
+          fits the screen. Hidden lazy images are never fetched. */}
       <section className={styles.wall} aria-label={`Photographs from ${placeName}`}>
-        {photos.map((photo, index) => (
-          <button
-            type="button"
-            key={photo.id}
-            className={styles.photo}
-            onClick={() => setActiveIndex(index)}
-            aria-label={`View photograph from ${placeName}`}
-          >
-            {/* Natural-size image so portrait/landscape are preserved (no crop);
-                next/image's fill can't do intrinsic aspect without known dims.
-                width/height carry the real ratio (height ÷ width) so the browser
-                reserves the correct box up front — no layout shift as photos load.
-                The first few are eager + high-priority (they're above the fold). */}
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={photo.src}
-              alt={placeName}
-              width={1000}
-              height={Math.round(1000 * photo.ratio)}
-              loading={index < 3 ? "eager" : "lazy"}
-              fetchPriority={index === 0 ? "high" : undefined}
-              decoding="async"
-            />
-          </button>
+        {COLUMN_LAYOUTS.map((count) => (
+          <div key={count} className={`${styles.layout} ${styles[`cols${count}`]}`}>
+            {distribute(photos, count).map((column, columnIndex) => (
+              <div key={columnIndex} className={styles.column}>
+                {column.map(({ photo, index }) => (
+                  <button
+                    type="button"
+                    key={photo.id}
+                    className={styles.photo}
+                    onClick={() => setActiveIndex(index)}
+                    aria-label={`View photograph from ${placeName}`}
+                  >
+                    {/* Natural-size image so portrait/landscape are preserved (no crop).
+                        width/height carry the real ratio so the browser reserves the
+                        box up front (no layout shift). First few are eager. */}
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={photo.src}
+                      alt={placeName}
+                      width={1000}
+                      height={Math.round(1000 * photo.ratio)}
+                      loading={index < count ? "eager" : "lazy"}
+                      fetchPriority={index === 0 ? "high" : undefined}
+                      decoding="async"
+                    />
+                  </button>
+                ))}
+              </div>
+            ))}
+          </div>
         ))}
       </section>
 

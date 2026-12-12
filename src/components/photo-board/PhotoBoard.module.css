@@ -1,25 +1,30 @@
-/* Clean, minimalist gallery — tidy masonry columns, upright and evenly spaced. */
+/* Clean, minimalist gallery — tidy masonry columns, upright and evenly spaced.
+   Photos are distributed into columns in PhotoBoard.tsx (shortest column
+   first); all three layouts are rendered and CSS shows the one that fits. */
 .wall {
-  column-count: 3;
-  column-gap: clamp(1rem, 2.5vw, 2rem);
+  --gap: clamp(1rem, 2.5vw, 2rem);
   width: min(94vw, 1500px);
   margin: 0 auto;
   padding: clamp(2.5rem, 6vw, 5rem) clamp(1.25rem, 4vw, 3rem) 8rem;
   background: #fff;
 }
 
-@media (min-width: 1200px) { .wall { column-count: 4; } }
-@media (max-width: 640px) { .wall { column-count: 2; } }
+.layout { display: none; gap: var(--gap); align-items: flex-start; }
+.column { display: flex; flex: 1 1 0; min-width: 0; flex-direction: column; }
+
+/* 2 columns on phones, 3 on tablets / small laptops, 4 on wide screens. */
+@media (max-width: 640px) { .cols2 { display: flex; } }
+@media (min-width: 641px) and (max-width: 1199px) { .cols3 { display: flex; } }
+@media (min-width: 1200px) { .cols4 { display: flex; } }
 
 .photo {
   position: relative;
   display: block;
   width: 100%;
-  margin: 0 0 clamp(1rem, 2.5vw, 2rem);
+  margin: 0 0 var(--gap);
   padding: 0;
   border: 0;
   background: none;
-  break-inside: avoid;
   cursor: zoom-in;
   transition: transform 200ms ease, filter 200ms ease;
 }

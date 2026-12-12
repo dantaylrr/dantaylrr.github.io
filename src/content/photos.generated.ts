@@ -2964,6 +2964,400 @@ export const GENERATED_PHOTOS: Record<string, GeneratedPhoto[]> = {
       "ratio": 1.33
     }
   ],
+  "hong-kong": [
+    {
+      "id": "01",
+      "src": "/images/places/hong-kong/01.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "02",
+      "src": "/images/places/hong-kong/02.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "03",
+      "src": "/images/places/hong-kong/03.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "04",
+      "src": "/images/places/hong-kong/04.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "05",
+      "src": "/images/places/hong-kong/05.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "06",
+      "src": "/images/places/hong-kong/06.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "07",
+      "src": "/images/places/hong-kong/07.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "08",
+      "src": "/images/places/hong-kong/08.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "09",
+      "src": "/images/places/hong-kong/09.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "10",
+      "src": "/images/places/hong-kong/10.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "11",
+      "src": "/images/places/hong-kong/11.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "12",
+      "src": "/images/places/hong-kong/12.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "13",
+      "src": "/images/places/hong-kong/13.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "14",
+      "src": "/images/places/hong-kong/14.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "15",
+      "src": "/images/places/hong-kong/15.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "16",
+      "src": "/images/places/hong-kong/16.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "17",
+      "src": "/images/places/hong-kong/17.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "18",
+      "src": "/images/places/hong-kong/18.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "19",
+      "src": "/images/places/hong-kong/19.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "20",
+      "src": "/images/places/hong-kong/20.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "21",
+      "src": "/images/places/hong-kong/21.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "22",
+      "src": "/images/places/hong-kong/22.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "23",
+      "src": "/images/places/hong-kong/23.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "24",
+      "src": "/images/places/hong-kong/24.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "25",
+      "src": "/images/places/hong-kong/25.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "26",
+      "src": "/images/places/hong-kong/26.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "27",
+      "src": "/images/places/hong-kong/27.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "28",
+      "src": "/images/places/hong-kong/28.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "29",
+      "src": "/images/places/hong-kong/29.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "30",
+      "src": "/images/places/hong-kong/30.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "31",
+      "src": "/images/places/hong-kong/31.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "32",
+      "src": "/images/places/hong-kong/32.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "33",
+      "src": "/images/places/hong-kong/33.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "34",
+      "src": "/images/places/hong-kong/34.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "35",
+      "src": "/images/places/hong-kong/35.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "36",
+      "src": "/images/places/hong-kong/36.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "37",
+      "src": "/images/places/hong-kong/37.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "38",
+      "src": "/images/places/hong-kong/38.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "39",
+      "src": "/images/places/hong-kong/39.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "40",
+      "src": "/images/places/hong-kong/40.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "41",
+      "src": "/images/places/hong-kong/41.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "42",
+      "src": "/images/places/hong-kong/42.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "43",
+      "src": "/images/places/hong-kong/43.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "44",
+      "src": "/images/places/hong-kong/44.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "45",
+      "src": "/images/places/hong-kong/45.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "46",
+      "src": "/images/places/hong-kong/46.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "47",
+      "src": "/images/places/hong-kong/47.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "48",
+      "src": "/images/places/hong-kong/48.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "49",
+      "src": "/images/places/hong-kong/49.jpg",
+      "alt": "hong kong",
+      "caption": "hong kong",
+      "orientation": "portrait",
+      "ratio": 1.33
+    }
+  ],
   "iceland": [
     {
       "id": "01",
@@ -7466,6 +7860,192 @@ export const GENERATED_PHOTOS: Record<string, GeneratedPhoto[]> = {
       "ratio": 1.33
     }
   ],
+  "singapore": [
+    {
+      "id": "01",
+      "src": "/images/places/singapore/01.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "02",
+      "src": "/images/places/singapore/02.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "03",
+      "src": "/images/places/singapore/03.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "04",
+      "src": "/images/places/singapore/04.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "05",
+      "src": "/images/places/singapore/05.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "06",
+      "src": "/images/places/singapore/06.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "07",
+      "src": "/images/places/singapore/07.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "08",
+      "src": "/images/places/singapore/08.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "09",
+      "src": "/images/places/singapore/09.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "10",
+      "src": "/images/places/singapore/10.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "11",
+      "src": "/images/places/singapore/11.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "12",
+      "src": "/images/places/singapore/12.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "13",
+      "src": "/images/places/singapore/13.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "14",
+      "src": "/images/places/singapore/14.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "15",
+      "src": "/images/places/singapore/15.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "16",
+      "src": "/images/places/singapore/16.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "17",
+      "src": "/images/places/singapore/17.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "18",
+      "src": "/images/places/singapore/18.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "19",
+      "src": "/images/places/singapore/19.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "20",
+      "src": "/images/places/singapore/20.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "21",
+      "src": "/images/places/singapore/21.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "22",
+      "src": "/images/places/singapore/22.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "23",
+      "src": "/images/places/singapore/23.jpg",
+      "alt": "singapore",
+      "caption": "singapore",
+      "orientation": "portrait",
+      "ratio": 1.33
+    }
+  ],
   "strasbourg": [
     {
       "id": "01",
@@ -7520,6 +8100,240 @@ export const GENERATED_PHOTOS: Record<string, GeneratedPhoto[]> = {
       "src": "/images/places/strasbourg/07.jpg",
       "alt": "strasbourg",
       "caption": "strasbourg",
+      "orientation": "portrait",
+      "ratio": 1.33
+    }
+  ],
+  "taiwan": [
+    {
+      "id": "01",
+      "src": "/images/places/taiwan/01.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "17",
+      "src": "/images/places/taiwan/17.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "landscape",
+      "ratio": 0.75
+    },
+    {
+      "id": "02",
+      "src": "/images/places/taiwan/02.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "03",
+      "src": "/images/places/taiwan/03.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "04",
+      "src": "/images/places/taiwan/04.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "05",
+      "src": "/images/places/taiwan/05.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "06",
+      "src": "/images/places/taiwan/06.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "07",
+      "src": "/images/places/taiwan/07.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "08",
+      "src": "/images/places/taiwan/08.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "09",
+      "src": "/images/places/taiwan/09.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "10",
+      "src": "/images/places/taiwan/10.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "11",
+      "src": "/images/places/taiwan/11.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "12",
+      "src": "/images/places/taiwan/12.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "13",
+      "src": "/images/places/taiwan/13.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "14",
+      "src": "/images/places/taiwan/14.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "15",
+      "src": "/images/places/taiwan/15.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "16",
+      "src": "/images/places/taiwan/16.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "18",
+      "src": "/images/places/taiwan/18.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "19",
+      "src": "/images/places/taiwan/19.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "20",
+      "src": "/images/places/taiwan/20.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "21",
+      "src": "/images/places/taiwan/21.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "22",
+      "src": "/images/places/taiwan/22.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "23",
+      "src": "/images/places/taiwan/23.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "24",
+      "src": "/images/places/taiwan/24.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "25",
+      "src": "/images/places/taiwan/25.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "26",
+      "src": "/images/places/taiwan/26.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "27",
+      "src": "/images/places/taiwan/27.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "28",
+      "src": "/images/places/taiwan/28.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
+      "orientation": "portrait",
+      "ratio": 1.33
+    },
+    {
+      "id": "29",
+      "src": "/images/places/taiwan/29.jpg",
+      "alt": "taiwan",
+      "caption": "taiwan",
       "orientation": "portrait",
       "ratio": 1.33
     }
